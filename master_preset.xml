@@ -10946,6 +10946,8 @@
                 <optional>
                     <text key="name" text="Name"/>
                     <combo key="handicap" text="Handicap rating" values="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18" value_type="integer"/>
+                    <combo key="handicap:women" text="Womens handicap" values="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18" value_type="integer"/>
+                    <combo key="handicap:men" text="Mens handicap" values="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18" value_type="integer"/>
                 </optional>
             </item> <!-- Hole -->
             <item name="Pin" name_context="golf" icon="${sport_golf_pin}" type="node" preset_name_label="true">
