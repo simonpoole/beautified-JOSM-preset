@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<presets version="5.112.1" xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" shortdescription="Default OpenStreetMap Preset for Vespucci and JOSM" 
+<presets version="5.113.0" xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" shortdescription="Default OpenStreetMap Preset for Vespucci and JOSM" 
     description="General purpose OpenStreetMap preset for Vespucci and JOSM, based on the original JOSM version" 
     object_keys="advertising,attraction,area:highway,building:part,cemetery,club,departures_board,disc_golf,golf,ford,harbour,hazard,noexit,indoor,indoormark,playground,pipeline,piste:type,police,public_transport,seamark:type,traffic_calming,traffic_sign,traffic_sign:backward,traffic_sign:forward,marker,mountain_pass,telecom,roller_coaster,climbing,road_marking,disused:amenity,disused:building,disused:highway,disused:leisure,disused:man_made,disused:military,disused:railway,disused:shop,abandoned:amenity,abandoned:building,abandoned:highway,abandoned:leisure,abandoned:man_made,abandoned:military,abandoned:railway,abandoned:shop">
 <!--
@@ -12010,6 +12010,7 @@
             <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true" />
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true" />
         </item> <!-- Tower -->
         <item name="Mast" icon="${man_made_mast}" type="node,closedway" preset_name_label="true">
             <link wiki="Tag:man_made=mast"/>
@@ -12027,6 +12028,7 @@
             <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true" />
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true" />
         </item> <!-- Mast -->
         <item name="Utility pole" icon="${man_made_pole}" type="node" preset_name_label="true">
             <link wiki="Tag:man_made=utility_pole"/>
@@ -12049,6 +12051,23 @@
                 <text key="operator" text="Operator"/>
                 <reference ref="communication_types"/>
             </optional>
+            <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true" />
+            <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true" />
+            <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true" />
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true" />
+        </item> <!-- Antenna -->
+        <item name="Satellite dish" icon="${man_made_satellite_dish}" type="node,closedway" preset_name_label="true">
+            <link wiki="Tag:man_made=satellite_dish"/>
+            <space/>
+            <key key="man_made" value="satellite_dish" />
+            <optional>
+                <text key="name" text="Name"/>
+                <text key="height" text="Height (meters)" length="7" value_type="dimension_vertical"/>
+                <text key="operator" text="Operator"/>
+                <reference ref="communication_types"/>
+                <combo key="location" text="Location" values="roof,surface" display_values="Roof,Surface" values_context="power"/>
+            </optional>
+            <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true" />
@@ -12712,6 +12731,7 @@
             <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true" />
             <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true" />
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true" />
         </item> <!-- Telescope -->
     </group> <!-- Man Made -->
     <group name="Bridges" icon="${bridges_group}">
